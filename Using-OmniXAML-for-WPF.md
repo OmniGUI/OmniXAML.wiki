@@ -1,6 +1,6 @@
-1. Create a new project of type "WPF Application"
+1. Create a new project of type "WPF Application" and be sure that you select at least .NET Framework 4.5.1
 2. Install the NuGet package: **OmniXaml.Wpf**.
-3. Go to the Properties page of **MainWindow.xaml** and set the *Build Action* to *None*, and *Copy to Output Directory* to either *Copy always* or *Copy if newer*.
+3. Go to the Properties page of **MainWindow.xaml** and set the property *Copy to Output Directory* to either *Copy always* or *Copy if newer*.
 4. Open **MainWindow.xaml** and replace its content with this:
     ```xml
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
