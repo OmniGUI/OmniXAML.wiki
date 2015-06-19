@@ -26,4 +26,5 @@
         mainWindow.Show();
     }
 ```
+    Don't forget to add the `using OmniXaml.Wpf;` part along with the other *using* statements ;)
 7. Run it!
