@@ -3,7 +3,7 @@
  1. Add the **OmniXaml.Services** package to it
  2. Insert this code:
 
-```<language>
+```cs
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -11,7 +11,6 @@ using OmniXaml.Attributes;
 using OmniXaml.Services;
 
 [assembly: XmlnsDefinition("root", "Sample")]   // We define a namespace named "root" that will map to the Sample namespace
-
 namespace Sample
 {
     class Program
